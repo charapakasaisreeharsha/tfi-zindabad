@@ -1,0 +1,15 @@
+/* src/css/variables.css */
+:root {
+  /* 🎨 Colors */
+  --cs-bg: #09090B;
+  --cs-surface: #151518;
+  --cs-text: #FAF9F6;
+  --cs-text-muted: #A1A1AA;
+  --cs-primary: #FF2D55;
+  --cs-secondary: #00F0FF;
+  --cs-border: #27272A;
+
+  /* 🔤 Fonts */
+  --font-sans: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hero: 'Koulen';
+}

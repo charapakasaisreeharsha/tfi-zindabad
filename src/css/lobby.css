@@ -1,0 +1,51 @@
+/* src/css/lobby.css */
+.lobby-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--cs-bg);
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.typewriter-text {
+  font-family: var(--font-hero);
+  font-size: 4rem;
+  font-weight: 600;
+  color: var(--cs-text);
+  margin-bottom: 2.5rem;
+  line-height: 1.4;
+}
+
+.cta-button {
+  background: none;
+  color: var(--cs-text);
+  border: 2px solid white;
+  padding: 14px 32px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.2rem;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cta-button:hover {
+  color: var(--cs-primary);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .typewriter-text {
+    font-size: 1.5rem;
+  }
+  .cta-button {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+  }
+}

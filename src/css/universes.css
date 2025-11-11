@@ -1,0 +1,190 @@
+.universes-section {
+  position: relative;
+  height: 160vh;
+  background: #000000;
+  overflow: hidden;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.grid-item {
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.grid-item.center {
+  z-index: 5;
+  transform-origin: center center;
+}
+
+/* Text overlay */
+.text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  text-align: center;
+  color: white;
+  opacity: 0;
+  z-index: 20;
+}
+
+.text-overlay .title {
+  font-size: 3rem;
+  font-family: var(--font-hero, sans-serif);
+  margin-bottom: 0.5rem;
+}
+
+.text-overlay .subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.5rem;
+}
+
+.explore-btn {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.explore-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* Store Cards Overlay */
+.store-cards-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  z-index: 30;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.store-cards-container {
+  background: transparent;
+  border-radius: 20px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.store-cards-scroll {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding-bottom: 1rem;
+  margin-top: 4rem;
+}
+
+.store-cards-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.store-card {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.store-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.film-badge {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: white;
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 0 0 15px 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.store-card-image {
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+}
+
+.store-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.store-card:hover .store-card-image img {
+  transform: scale(1.05);
+}
+
+.store-card-info {
+  padding: 1.5rem;
+  color: white;
+}
+
+.store-card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-hero, sans-serif);
+}
+
+.store-card-price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff6b35;
+  margin: 0;
+}
+
+.btn-show-more {
+  display: block;
+  margin: 2rem auto 0;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  background: transparent;
+  color: white;
+  border: 2px solid var(--cs-primary);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-show-more:hover {
+  background: var(--cs-primary);
+  color: black;
+}
+
+/* The next section */
+.next-section {
+  height: 100vh;
+  background: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+}

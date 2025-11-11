@@ -1,0 +1,121 @@
+/* src/css/our-story.css */
+.our-story-section {
+  padding: 5rem 2rem;
+  background: url('../../public/crowd.png') center/cover no-repeat;
+  background-color: var(--cs-bg);
+  overflow: hidden;
+  position: relative;
+}
+
+.our-story-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(9, 9, 11, 0.8);
+  z-index: 1;
+}
+
+.story-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  min-height: 800px;
+}
+
+.story-image {
+  width: 100%;
+  max-width: 600px;
+  height: 700px;
+  overflow: hidden;
+  border-radius: 16px;
+  position: relative;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.story-image:hover img {
+  transform: scale(1.05);
+}
+
+.story-content {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: var(--font-hero);
+  font-size: 2.2rem;
+  color: var(--cs-text);
+  margin-bottom: 1.5rem;
+}
+
+
+
+.story-text {
+  font-family: var(--font-sans);
+  color: var(--cs-text-muted);
+  margin: 0 0 1.2rem;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.story-text:last-child {
+  margin-bottom: 0;
+}
+
+.btn-join {
+  background: var(--cs-primary);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 45, 85, 0.3);
+}
+
+.btn-join:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 45, 85, 0.5);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .story-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .story-image {
+    flex: none;
+    width: 100%;
+    height: 300px;
+  }
+
+  .story-content {
+    flex: none;
+    width: 100%;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
